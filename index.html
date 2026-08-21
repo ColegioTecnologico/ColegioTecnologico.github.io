@@ -1,0 +1,3459 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Tecnológico | Creatividad e Inventiva</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+<style>
+
+/* =====================================================
+   COLORES INSTITUCIONALES
+===================================================== */
+
+:root{
+
+    --azul-oscuro:#002b72;
+    --azul:#0057b8;
+    --azul-claro:#eaf3ff;
+    --rojo:#d7192d;
+    --rojo-claro:#ff3348;
+    --blanco:#ffffff;
+    --gris:#f4f7fb;
+    --texto:#222222;
+
+}
+
+
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+    font-family:'Segoe UI',Arial,sans-serif;
+
+    scroll-behavior:smooth;
+
+}
+
+
+html{
+
+    scroll-padding-top:20px;
+
+}
+
+
+body{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #f4f7fb 0%,
+        #ffffff 45%,
+        #eef5ff 100%
+    );
+
+    color:var(--texto);
+
+}
+
+
+/* =====================================================
+   BARRA LATERAL
+===================================================== */
+
+.sidebar{
+
+    width:270px;
+    height:100vh;
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    z-index:1000;
+
+    background:
+
+    linear-gradient(
+        180deg,
+        #002b72 0%,
+        #004aad 70%,
+        #0057b8 100%
+    );
+
+    box-shadow:
+    5px 0 25px rgba(0,43,114,.25);
+
+    padding:25px 0;
+
+    overflow-y:auto;
+
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo-area{
+
+    text-align:center;
+
+    padding:
+    0 20px 25px;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.20);
+
+}
+
+
+.logo-area img{
+
+    width:115px;
+    height:115px;
+
+    object-fit:contain;
+
+    background:transparent;
+
+    border-radius:0;
+
+    padding:0;
+
+    margin-bottom:12px;
+
+    box-shadow:none;
+
+}
+
+
+.logo-area h2{
+
+    color:white;
+
+    font-size:25px;
+
+    letter-spacing:2px;
+
+}
+
+
+.logo-area h2 span{
+
+    color:var(--rojo-claro);
+
+}
+
+
+.logo-area p{
+
+    color:white;
+
+    font-size:14px;
+
+    margin-top:6px;
+
+    font-style:italic;
+
+}
+
+
+/* =====================================================
+   MENÚ
+===================================================== */
+
+.sidebar ul{
+
+    list-style:none;
+
+    margin-top:25px;
+
+}
+
+
+.sidebar ul li{
+
+    margin:5px 12px;
+
+}
+
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 20px;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+
+.sidebar ul li a i{
+
+    width:25px;
+
+    text-align:center;
+
+}
+
+
+.sidebar ul li a:hover{
+
+    background:
+
+    linear-gradient(
+        90deg,
+        var(--rojo),
+        var(--rojo-claro)
+    );
+
+    transform:translateX(5px);
+
+}
+
+
+/* =====================================================
+   CONTENIDO
+===================================================== */
+
+.main{
+
+    margin-left:270px;
+
+    width:calc(100% - 270px);
+
+}
+
+
+/* =====================================================
+   INICIO
+===================================================== */
+
+.inicio{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:50px;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #002b72 0%,
+        #0057b8 55%,
+        #d7192d 100%
+    );
+
+}
+
+
+/* =====================================================
+   BANNER
+===================================================== */
+
+.banner{
+
+    width:100%;
+
+    max-width:1200px;
+
+    text-align:center;
+
+    background:
+    rgba(255,255,255,.13);
+
+    border:
+    1px solid rgba(255,255,255,.30);
+
+    border-radius:30px;
+
+    padding:45px;
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.30);
+
+}
+
+
+.banner img{
+
+    width:100%;
+
+    max-height:430px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+}
+
+
+.banner h1{
+
+    color:white;
+
+    font-size:52px;
+
+    margin-bottom:15px;
+
+}
+
+
+.banner h1 span{
+
+    color:#ff3348;
+
+}
+
+
+.banner p{
+
+    color:white;
+
+    font-size:21px;
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:1.6;
+
+}
+
+
+.eslogan{
+
+    margin-top:20px;
+
+    font-size:29px !important;
+
+    font-weight:bold;
+
+    color:white !important;
+
+}
+
+
+/* =====================================================
+   SECCIONES
+===================================================== */
+
+section{
+
+    padding:90px 50px;
+
+}
+
+
+.titulo{
+
+    font-size:42px;
+
+    color:var(--azul-oscuro);
+
+    margin-bottom:45px;
+
+    border-left:
+    7px solid var(--rojo);
+
+    padding-left:15px;
+
+}
+
+
+/* =====================================================
+   CARRERAS
+===================================================== */
+
+.carreras{
+
+    background:#ffffff;
+
+}
+
+
+.modalidad{
+
+    margin-bottom:75px;
+
+}
+
+
+.modalidad-titulo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:var(--azul-oscuro);
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+}
+
+
+.modalidad-titulo i{
+
+    color:var(--rojo);
+
+}
+
+
+/* =====================================================
+   TARJETAS
+===================================================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:28px;
+
+}
+
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    border:
+    1px solid #dce3ed;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 15px 35px rgba(0,50,120,.20);
+
+    border-color:var(--azul);
+
+}
+
+
+.card-top{
+
+    height:7px;
+
+    background:
+
+    linear-gradient(
+        90deg,
+        var(--azul-oscuro),
+        var(--rojo)
+    );
+
+}
+
+
+/* =====================================================
+   IMÁGENES
+===================================================== */
+
+.card-image{
+
+    width:100%;
+
+    height:210px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.5s;
+
+}
+
+
+.card:hover .card-image{
+
+    transform:scale(1.04);
+
+}
+
+
+/* =====================================================
+   CONTENIDO DE TARJETAS
+===================================================== */
+
+.card-content{
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    flex:1;
+
+}
+
+
+.card h3{
+
+    color:var(--azul-oscuro);
+
+    font-size:23px;
+
+    margin-bottom:12px;
+
+    line-height:1.3;
+
+}
+
+
+.card p{
+
+    color:#555;
+
+    line-height:1.6;
+
+    margin-bottom:20px;
+
+    flex:1;
+
+}
+
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
+.btn{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #d7192d,
+        #ef233c
+    );
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+    width:100%;
+
+}
+
+
+.btn:hover{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #002b72,
+        #0057b8
+    );
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 5px 15px rgba(0,43,114,.25);
+
+}
+
+
+/* =====================================================
+   ACERCA
+===================================================== */
+
+.acerca{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #f4f7fb,
+        #ffffff,
+        #edf5ff
+    );
+
+}
+
+
+.info-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+
+.info-box{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    border-top:
+    5px solid var(--azul);
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+.info-box:hover{
+
+    transform:translateY(-5px);
+
+    border-top-color:var(--rojo);
+
+}
+
+
+.info-box h3{
+
+    color:var(--azul-oscuro);
+
+    font-size:27px;
+
+    margin-bottom:15px;
+
+}
+
+
+.info-box h3 i{
+
+    color:var(--rojo);
+
+    margin-right:8px;
+
+}
+
+
+.info-box p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+
+/* =====================================================
+   VALORES
+===================================================== */
+
+.valores{
+
+    margin-top:40px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+}
+
+
+.valor{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #002b72,
+        #0057b8
+    );
+
+    color:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+
+.valor:hover{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #d7192d,
+        #ef233c
+    );
+
+    transform:translateY(-5px);
+
+}
+
+
+.valor i{
+
+    font-size:35px;
+
+    margin-bottom:12px;
+
+}
+
+
+/* =====================================================
+   BANDA
+===================================================== */
+
+.banda{
+    background:
+    linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f4f7fb 55%,
+        #eaf3ff 100%
+    );
+}
+
+.banda-container{
+    display:grid;
+    grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);
+    gap:45px;
+    align-items:center;
+    max-width:1200px;
+    margin:auto;
+}
+
+.banda-image{
+    width:100%;
+    max-height:520px;
+    object-fit:cover;
+    border-radius:22px;
+    display:block;
+    box-shadow:0 15px 35px rgba(0,43,114,.18);
+    border:4px solid white;
+}
+
+.banda-content{
+    background:white;
+    padding:40px;
+    border-radius:22px;
+    border-left:6px solid var(--rojo);
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.banda-content h3{
+    color:var(--azul-oscuro);
+    font-size:34px;
+    margin-bottom:18px;
+}
+
+.banda-content h3 i{
+    color:var(--rojo);
+    margin-right:10px;
+}
+
+.banda-content p{
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:18px;
+}
+
+.banda-logro{
+    display:inline-block;
+    margin-top:5px;
+    padding:12px 18px;
+    border-radius:30px;
+    background:linear-gradient(135deg,#002b72,#0057b8);
+    color:white !important;
+    font-weight:bold;
+    font-size:17px !important;
+    line-height:1.4 !important;
+}
+
+/* =====================================================
+   CONTACTO
+===================================================== */
+
+.contacto{
+
+    background:white;
+
+}
+
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+
+.contact-box{
+
+    padding:30px;
+
+    background:#f4f7fb;
+
+    border-radius:18px;
+
+    border-left:
+    5px solid var(--rojo);
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.05);
+
+}
+
+
+.contact-box p{
+
+    margin-bottom:20px;
+
+    color:#444;
+
+    font-size:17px;
+
+}
+
+
+.contact-box i{
+
+    color:var(--azul);
+
+    width:30px;
+
+    font-size:20px;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #002b72,
+        #004aad
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+    line-height:1.8;
+
+}
+
+
+footer strong{
+
+    color:#ff3348;
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:1000px){
+
+    .sidebar{
+
+        width:220px;
+
+    }
+
+
+    .main{
+
+        margin-left:220px;
+
+        width:
+        calc(100% - 220px);
+
+    }
+
+
+    .banner h1{
+
+        font-size:42px;
+
+    }
+
+
+    section{
+
+        padding:70px 30px;
+
+    }
+
+
+    .cards{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+}
+
+
+/* =====================================================
+   TELÉFONOS
+===================================================== */
+
+@media(max-width:700px){
+
+    body{
+
+        padding-top:75px;
+
+    }
+
+
+    /* MENÚ SUPERIOR */
+
+    .sidebar{
+
+        width:100%;
+
+        height:75px;
+
+        position:fixed;
+
+        top:0;
+
+        left:0;
+
+        padding:8px 12px;
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:space-between;
+
+        overflow:visible;
+
+    }
+
+
+    /* LOGO */
+
+    .logo-area{
+
+        display:flex;
+
+        align-items:center;
+
+        gap:10px;
+
+        border:none;
+
+        padding:0;
+
+        text-align:left;
+
+    }
+
+
+    .logo-area img{
+
+        width:52px;
+
+        height:52px;
+
+        margin:0;
+
+        padding:0;
+
+        background:transparent;
+
+        box-shadow:none;
+
+    }
+
+
+    .logo-area h2{
+
+        font-size:19px;
+
+        letter-spacing:1px;
+
+    }
+
+
+    .logo-area p{
+
+        display:none;
+
+    }
+
+
+    /* MENÚ */
+
+    .sidebar ul{
+
+        display:flex;
+
+        margin:0;
+
+        gap:3px;
+
+    }
+
+
+    .sidebar ul li{
+
+        margin:0;
+
+    }
+
+
+    .sidebar ul li a{
+
+        padding:10px;
+
+        justify-content:center;
+
+        border-radius:8px;
+
+    }
+
+
+    .sidebar ul li a span{
+
+        display:none;
+
+    }
+
+
+    .sidebar ul li a i{
+
+        width:auto;
+
+        font-size:18px;
+
+    }
+
+
+    /* CONTENIDO */
+
+    .main{
+
+        margin-left:0;
+
+        width:100%;
+
+    }
+
+
+    /* INICIO */
+
+    .inicio{
+
+        min-height:
+        calc(100vh - 75px);
+
+        padding:20px 15px;
+
+    }
+
+
+    .banner{
+
+        padding:20px;
+
+        border-radius:20px;
+
+    }
+
+
+    .banner img{
+
+        height:230px;
+
+        margin-bottom:20px;
+
+        border-radius:15px;
+
+    }
+
+
+    .banner h1{
+
+        font-size:31px;
+
+        line-height:1.2;
+
+    }
+
+
+    .banner p{
+
+        font-size:17px;
+
+        line-height:1.5;
+
+    }
+
+
+    .eslogan{
+
+        font-size:22px !important;
+
+    }
+
+
+    /* SECCIONES */
+
+    section{
+
+        padding:55px 15px;
+
+    }
+
+
+    .titulo{
+
+        font-size:29px;
+
+        margin-bottom:35px;
+
+        border-left-width:5px;
+
+    }
+
+
+    .modalidad{
+
+        margin-bottom:55px;
+
+    }
+
+
+    .modalidad-titulo{
+
+        font-size:25px;
+
+    }
+
+
+    /* CARRERAS */
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+        gap:22px;
+
+    }
+
+
+    .card-image{
+
+        height:220px;
+
+    }
+
+
+    .card-content{
+
+        padding:22px;
+
+    }
+
+
+    .card h3{
+
+        font-size:21px;
+
+    }
+
+
+    /* BANDA */
+
+    .banda-container{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .banda-content{
+        padding:25px;
+    }
+
+    .banda-content h3{
+        font-size:28px;
+    }
+
+    .banda-content p{
+        font-size:16px;
+    }
+
+    .banda-image{
+        max-height:400px;
+    }
+
+
+    /* CONTACTO */
+
+    .contact-box{
+
+        padding:22px;
+
+    }
+
+
+    .contact-box p{
+
+        font-size:16px;
+
+    }
+
+}
+
+
+/* =====================================================
+   TELÉFONOS PEQUEÑOS
+===================================================== */
+
+@media(max-width:400px){
+
+    .logo-area h2{
+
+        font-size:16px;
+
+    }
+
+
+    .logo-area img{
+
+        width:45px;
+
+        height:45px;
+
+    }
+
+
+    .sidebar ul li a{
+
+        padding:8px;
+
+    }
+
+
+    .sidebar ul li a i{
+
+        font-size:16px;
+
+    }
+
+
+    .banda-content{
+        padding:20px;
+    }
+
+    .banda-content h3{
+        font-size:24px;
+    }
+
+    .banda-logro{
+        font-size:14px !important;
+    }
+
+
+    .banner h1{
+
+        font-size:27px;
+
+    }
+
+
+    .banner img{
+
+        height:190px;
+
+    }
+
+}
+
+
+/* =====================================================
+   CHATBOT
+===================================================== */
+
+.chatbot-button{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #d7192d,
+        #ef233c
+    );
+
+    color:white;
+
+    font-size:27px;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+}
+
+
+.chatbot-button:hover{
+
+    transform:scale(1.08);
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #002b72,
+        #0057b8
+    );
+
+}
+
+
+/* =====================================================
+   VENTANA DEL CHATBOT
+===================================================== */
+
+.chatbot{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:105px;
+
+    width:350px;
+
+    height:480px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 15px 45px rgba(0,0,0,.25);
+
+    overflow:hidden;
+
+    z-index:9998;
+
+    display:none;
+
+    flex-direction:column;
+
+    border:1px solid #dce3ed;
+
+}
+
+
+/* =====================================================
+   ENCABEZADO DEL CHATBOT
+===================================================== */
+
+.chatbot-header{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #002b72,
+        #0057b8
+    );
+
+    color:white;
+
+    padding:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+
+.chatbot-header > div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+.chatbot-header > div > i{
+
+    font-size:24px;
+
+}
+
+
+.chatbot-header h3{
+
+    font-size:18px;
+
+}
+
+
+.chatbot-close{
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+}
+
+
+/* =====================================================
+   MENSAJES
+===================================================== */
+
+.chatbot-messages{
+
+    flex:1;
+
+    padding:18px;
+
+    overflow-y:auto;
+
+    background:#f4f7fb;
+
+}
+
+
+.bot-message,
+.user-message{
+
+    max-width:85%;
+
+    padding:11px 14px;
+
+    border-radius:14px;
+
+    margin-bottom:12px;
+
+    line-height:1.4;
+
+    font-size:14px;
+
+}
+
+
+.bot-message{
+
+    background:white;
+
+    color:#333;
+
+    border-bottom-left-radius:4px;
+
+}
+
+
+.user-message{
+
+    background:#0057b8;
+
+    color:white;
+
+    margin-left:auto;
+
+    border-bottom-right-radius:4px;
+
+}
+
+
+/* =====================================================
+   OPCIONES
+===================================================== */
+
+.chatbot-options{
+
+    padding:10px 15px;
+
+    background:white;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:7px;
+
+}
+
+
+.chatbot-options button{
+
+    border:1px solid #0057b8;
+
+    background:white;
+
+    color:#0057b8;
+
+    padding:8px 10px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    font-size:12px;
+
+    transition:.3s;
+
+}
+
+
+.chatbot-options button:hover{
+
+    background:#0057b8;
+
+    color:white;
+
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.chatbot-input{
+
+    display:flex;
+
+    border-top:1px solid #ddd;
+
+    background:white;
+
+}
+
+
+.chatbot-input input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:15px;
+
+    font-size:14px;
+
+}
+
+
+.chatbot-input button{
+
+    width:55px;
+
+    border:none;
+
+    background:#d7192d;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+
+/* =====================================================
+   CHATBOT EN TELÉFONOS
+===================================================== */
+
+@media(max-width:700px){
+
+    .chatbot{
+
+        right:10px;
+
+        bottom:82px;
+
+        width:calc(100% - 20px);
+
+        height:390px;
+
+        max-height:calc(100vh - 100px);
+
+        border-radius:16px;
+
+    }
+
+
+    .chatbot-header{
+
+        padding:12px 15px;
+
+        min-height:55px;
+
+    }
+
+
+    .chatbot-header > div > i{
+
+        font-size:20px;
+
+    }
+
+
+    .chatbot-header h3{
+
+        font-size:16px;
+
+    }
+
+
+    .chatbot-close{
+
+        font-size:19px;
+
+    }
+
+
+    .chatbot-messages{
+
+        padding:12px;
+
+    }
+
+
+    .bot-message,
+    .user-message{
+
+        max-width:88%;
+
+        padding:9px 11px;
+
+        font-size:13px;
+
+        margin-bottom:8px;
+
+    }
+
+
+    .chatbot-options{
+
+        padding:7px 10px;
+
+        gap:5px;
+
+    }
+
+
+    .chatbot-options button{
+
+        padding:6px 9px;
+
+        font-size:11px;
+
+    }
+
+
+    .chatbot-input input{
+
+        padding:11px;
+
+        font-size:13px;
+
+    }
+
+
+    .chatbot-input button{
+
+        width:48px;
+
+        font-size:16px;
+
+    }
+
+
+    .chatbot-button{
+
+        right:12px;
+
+        bottom:12px;
+
+        width:55px;
+
+        height:55px;
+
+        font-size:22px;
+
+    }
+
+}
+
+
+/* =====================================================
+   TELÉFONOS MUY PEQUEÑOS
+===================================================== */
+
+@media(max-width:400px){
+
+    .chatbot{
+
+        right:8px;
+
+        bottom:75px;
+
+        width:calc(100% - 16px);
+
+        height:350px;
+
+        max-height:calc(100vh - 90px);
+
+        border-radius:14px;
+
+    }
+
+
+    .chatbot-header{
+
+        padding:10px 12px;
+
+        min-height:48px;
+
+    }
+
+
+    .chatbot-header h3{
+
+        font-size:14px;
+
+    }
+
+
+    .chatbot-header > div > i{
+
+        font-size:18px;
+
+    }
+
+
+    .bot-message,
+    .user-message{
+
+        font-size:12px;
+
+        padding:8px 10px;
+
+    }
+
+
+    .chatbot-options{
+
+        padding:5px 8px;
+
+    }
+
+
+    .chatbot-options button{
+
+        padding:5px 7px;
+
+        font-size:10px;
+
+    }
+
+
+    .chatbot-input input{
+
+        padding:9px;
+
+        font-size:12px;
+
+    }
+
+
+    .chatbot-input button{
+
+        width:43px;
+
+    }
+
+
+    .chatbot-button{
+
+        width:50px;
+
+        height:50px;
+
+        right:10px;
+
+        bottom:10px;
+
+        font-size:20px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     MENÚ
+===================================================== -->
+
+<div class="sidebar">
+
+
+    <div class="logo-area">
+
+        <img
+        src="logo.png"
+        alt="Escudo del Tecnológico">
+
+
+        <div>
+
+            <h2>
+                TECNOLÓ<span>GICO</span>
+            </h2>
+
+            <p>
+                Creatividad e Inventiva
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <ul>
+
+
+        <li>
+
+            <a href="#inicio">
+
+                <i class="fas fa-home"></i>
+
+                <span>
+                    Inicio
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="#carreras">
+
+                <i class="fas fa-graduation-cap"></i>
+
+                <span>
+                    Carreras
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="#acerca">
+
+                <i class="fas fa-school"></i>
+
+                <span>
+                    Nosotros
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="#banda">
+
+                <i class="fas fa-music"></i>
+
+                <span>
+                    Nuestra Banda
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <li>
+
+            <a href="#contacto">
+
+                <i class="fas fa-envelope"></i>
+
+                <span>
+                    Contacto
+                </span>
+
+            </a>
+
+        </li>
+
+
+    </ul>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     CONTENIDO PRINCIPAL
+===================================================== -->
+
+<div class="main">
+
+
+<!-- =====================================================
+     INICIO
+===================================================== -->
+
+<section
+id="inicio"
+class="inicio">
+
+
+    <div class="banner">
+
+
+        <img
+        src="fondo.jpeg"
+        alt="Colegio Tecnológico">
+
+
+        <h1>
+
+            Bienvenidos al
+
+            <span>
+                Tecnológico
+            </span>
+
+        </h1>
+
+
+        <p>
+
+            Formación académica, técnica y profesional
+            para preparar a nuestros estudiantes para
+            los desafíos del futuro.
+
+        </p>
+
+
+        <p class="eslogan">
+
+            💡 Creatividad e Inventiva
+
+        </p>
+
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     CARRERAS
+===================================================== -->
+
+<section
+id="carreras"
+class="carreras">
+
+
+<h2 class="titulo">
+
+    Nuestra Oferta Académica
+
+</h2>
+
+
+
+<!-- PLAN DIARIO -->
+
+<div class="modalidad">
+
+
+<h3 class="modalidad-titulo">
+
+    <i class="fas fa-sun"></i>
+
+    Plan Diario
+
+</h3>
+
+
+
+<div class="cards">
+
+
+<!-- BÁSICOS -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="basico.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+    Básicos
+</h3>
+
+<p>
+
+    Formación académica del nivel básico
+    para estudiantes que desean continuar
+    su preparación educativa.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- PERITO CONTADOR -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="perito.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Perito Contador con
+    Orientación en Computación
+
+</h3>
+
+<p>
+
+    Formación en contabilidad,
+    administración y herramientas
+    informáticas.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- ADMINISTRACIÓN -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="administracion.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Perito en Administración
+
+</h3>
+
+<p>
+
+    Preparación en gestión empresarial,
+    administración y liderazgo.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- SECRETARIADO -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="secre.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Secretariado y
+    Oficinista Jurídico
+
+</h3>
+
+<p>
+
+    Formación administrativa,
+    documental y conocimientos
+    relacionados con el área jurídica.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- ELECTRICIDAD -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="elec.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Bachillerato en Electricidad
+
+</h3>
+
+<p>
+
+    Instalaciones eléctricas,
+    mantenimiento y conocimientos
+    técnicos especializados.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- MECÁNICA -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="mecanica.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Bachillerato en
+    Mecánica Automotriz
+
+</h3>
+
+<p>
+
+    Diagnóstico, mantenimiento
+    y reparación de vehículos.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- COMPUTACIÓN -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="compu.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Bachillerato en Ciencias y Letras
+    con Orientación en Computación
+
+</h3>
+
+<p>
+
+    Formación científica, humanística
+    y tecnológica con orientación
+    en computación.
+
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- PLAN FIN DE SEMANA -->
+
+<div class="modalidad">
+
+
+<h3 class="modalidad-titulo">
+
+    <i class="fas fa-calendar-week"></i>
+
+    Plan Fin de Semana
+
+</h3>
+
+
+
+<div class="cards">
+
+
+<!-- BÁSICOS MENORES -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="basicoM.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Básicos para
+    Menores de Edad
+
+</h3>
+
+<p>
+
+    Programa de educación básica
+    diseñado para estudiantes
+    menores de edad.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- BÁSICOS MADUREZ -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="Basico2.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Básicos por Madurez
+
+</h3>
+
+<p>
+
+    Oportunidad para completar
+    los estudios del nivel básico
+    mediante modalidad por madurez.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- BACHILLERATO MADUREZ -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="madurez.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Bachillerato en Ciencias
+    y Letras por Madurez
+
+</h3>
+
+<p>
+
+    Programa dirigido a personas
+    que desean completar su
+    formación de nivel medio.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- COMPUTACIÓN COMERCIAL -->
+
+<div class="card">
+
+<div class="card-top"></div>
+
+<img
+class="card-image"
+src="ultima.jpeg"
+alt="Colegio Tecnológico">
+
+<div class="card-content">
+
+<h3>
+
+    Bachillerato en Computación
+    con Orientación Comercial
+
+</h3>
+
+<p>
+
+    Formación tecnológica combinada
+    con conocimientos comerciales
+    y empresariales.
+
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     ACERCA
+===================================================== -->
+
+<section
+id="acerca"
+class="acerca">
+
+
+<h2 class="titulo">
+
+    Acerca del Tecnológico
+
+</h2>
+
+
+
+<div class="info-container">
+
+
+<div class="info-box">
+
+<h3>
+
+<i class="fas fa-school"></i>
+
+Historia
+
+</h3>
+
+
+<p>
+
+El Tecnológico nace con el propósito
+de brindar una educación moderna,
+técnica y de calidad, preparando
+a jóvenes y adultos para enfrentar
+los desafíos académicos y
+profesionales del futuro.
+
+</p>
+
+</div>
+
+
+
+<div class="info-box">
+
+<h3>
+
+<i class="fas fa-bullseye"></i>
+
+Misión
+
+</h3>
+
+
+<p>
+
+Formar estudiantes con conocimientos
+científicos, tecnológicos y humanísticos,
+promoviendo valores, responsabilidad,
+innovación y compromiso con la sociedad.
+
+</p>
+
+</div>
+
+
+
+<div class="info-box">
+
+<h3>
+
+<i class="fas fa-eye"></i>
+
+Visión
+
+</h3>
+
+
+<p>
+
+Ser una institución educativa reconocida
+por la excelencia académica, la innovación,
+la creatividad y la formación integral
+de profesionales.
+
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<!-- VALORES -->
+
+<div class="valores">
+
+
+<div class="valor">
+
+<i class="fas fa-lightbulb"></i>
+
+<h3>
+Creatividad
+</h3>
+
+</div>
+
+
+<div class="valor">
+
+<i class="fas fa-gears"></i>
+
+<h3>
+Innovación
+</h3>
+
+</div>
+
+
+<div class="valor">
+
+<i class="fas fa-brain"></i>
+
+<h3>
+Inventiva
+</h3>
+
+</div>
+
+
+<div class="valor">
+
+<i class="fas fa-handshake"></i>
+
+<h3>
+Responsabilidad
+</h3>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     NUESTRA BANDA
+===================================================== -->
+
+<section
+id="banda"
+class="banda">
+
+    <h2 class="titulo">
+        Conoce nuestra banda
+    </h2>
+
+    <div class="banda-container">
+
+        <div>
+            <img
+            class="banda-image"
+            src="banda.jpeg"
+            alt="Blues Latin Band">
+        </div>
+
+        <div class="banda-content">
+
+            <h3>
+                <i class="fas fa-music"></i>
+                Blues Latin Band
+            </h3>
+
+            <p>
+                Conoce a nuestra banda escolar, <strong>Blues Latin Band</strong>,
+                un orgullo del Tecnológico que representa el talento,
+                la disciplina y la pasión musical de nuestros estudiantes.
+            </p>
+
+            <p class="banda-logro">
+                🏆 Subcampeones a Nivel Nacional ANBE
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACTO
+===================================================== -->
+
+<section
+id="contacto"
+class="contacto">
+
+
+<h2 class="titulo">
+
+    Contáctanos
+
+</h2>
+
+
+
+<div class="contact-grid">
+
+
+<div class="contact-box">
+
+
+<p>
+
+<i class="fas fa-phone"></i>
+
++502 78846329
+
+</p>
+
+
+
+
+
+<p>
+
+<i class="fas fa-envelope"></i>
+
+TECNOLOGICO2001@Hotmail.com
+
+</p>
+
+
+
+</div>
+
+
+
+<div class="contact-box">
+
+
+<p>
+
+<i class="fas fa-location-dot"></i>
+
+Guazacapan Santa Rosa Barrio San Sebastián.
+
+</p>
+
+
+<p>
+
+<i class="fab fa-facebook"></i>
+
+Colegio Tecnologico de informatica,
+Guazacapan, Santa Rosa
+
+</p>
+
+
+<p>
+
+<i class="fab fa-whatsapp"></i>
+
+WhatsApp:
++502 7884-6329
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+© 2026
+
+<strong>
+Tecnológico
+</strong>
+
+-
+
+Creatividad e Inventiva.
+
+<br>
+
+Todos los derechos reservados.
+
+</footer>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     CHATBOT
+===================================================== -->
+
+<div
+class="chatbot"
+id="chatbot">
+
+
+    <!-- ENCABEZADO -->
+
+    <div class="chatbot-header">
+
+
+        <div>
+
+            <i class="fas fa-robot"></i>
+
+            <div>
+
+                <h3>
+                    Asistente Tecnológico
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <button
+        class="chatbot-close"
+        onclick="cerrarChatbot()">
+
+            <i class="fas fa-times"></i>
+
+        </button>
+
+
+    </div>
+
+
+
+    <!-- MENSAJES -->
+
+    <div
+    class="chatbot-messages"
+    id="chatbotMessages">
+
+
+        <div class="bot-message">
+
+            👋 ¡Hola! Soy el asistente
+            del Tecnológico.
+
+            <br><br>
+
+            ¿En qué puedo ayudarte?
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- OPCIONES -->
+
+    <div class="chatbot-options">
+
+
+        <button
+        onclick="preguntaBot('carreras')">
+
+            🎓 Carreras
+
+        </button>
+
+
+        <button
+        onclick="preguntaBot('horarios')">
+
+            🕐 Horarios
+
+        </button>
+
+
+        <button
+        onclick="preguntaBot('contacto')">
+
+            📞 Contacto
+
+        </button>
+
+
+        <button
+        onclick="preguntaBot('ubicacion')">
+
+            📍 Ubicación
+
+        </button>
+
+
+    </div>
+
+
+
+    <!-- INPUT -->
+
+    <div class="chatbot-input">
+
+
+        <input
+        type="text"
+        id="chatbotInput"
+        placeholder="Escribe tu pregunta..."
+        onkeydown="if(event.key==='Enter') enviarMensaje()">
+
+
+        <button
+        onclick="enviarMensaje()">
+
+            <i class="fas fa-paper-plane"></i>
+
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =====================================================
+     BOTÓN DEL CHATBOT
+===================================================== -->
+
+<button
+class="chatbot-button"
+id="chatbotButton"
+onclick="abrirChatbot()">
+
+    <i class="fas fa-comments"></i>
+
+</button>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+/* =====================================================
+   FUNCIÓN ORIGINAL
+===================================================== */
+
+function mostrarInfo(carrera){
+
+    alert(
+
+        "Has seleccionado:\n\n"
+
+        +
+
+        carrera
+
+        +
+
+        "\n\n"
+
+        +
+
+        "Próximamente encontrarás aquí "
+
+        +
+
+        "más información sobre esta carrera."
+
+    );
+
+}
+
+
+
+/* =====================================================
+   ABRIR CHATBOT
+===================================================== */
+
+function abrirChatbot(){
+
+    const chatbot =
+        document.getElementById("chatbot");
+
+    chatbot.style.display = "flex";
+
+    document
+        .getElementById("chatbotInput")
+        .focus();
+
+}
+
+
+
+/* =====================================================
+   CERRAR CHATBOT
+===================================================== */
+
+function cerrarChatbot(){
+
+    document
+        .getElementById("chatbot")
+        .style.display = "none";
+
+}
+
+
+
+/* =====================================================
+   AGREGAR MENSAJE
+===================================================== */
+
+function agregarMensaje(texto,tipo){
+
+    const mensajes =
+        document.getElementById("chatbotMessages");
+
+
+    const mensaje =
+        document.createElement("div");
+
+
+    if(tipo === "usuario"){
+
+        mensaje.className =
+            "user-message";
+
+    }
+
+    else{
+
+        mensaje.className =
+            "bot-message";
+
+    }
+
+
+    mensaje.innerHTML = texto;
+
+
+    mensajes.appendChild(mensaje);
+
+
+    mensajes.scrollTop =
+        mensajes.scrollHeight;
+
+}
+
+
+
+/* =====================================================
+   BOTONES DEL CHATBOT
+===================================================== */
+
+function preguntaBot(tipo){
+
+    let respuesta = "";
+
+
+    if(tipo === "carreras"){
+
+        respuesta =
+
+        "🎓 En el Tecnológico contamos con:<br><br>" +
+
+        "• Básicos<br>" +
+
+        "• Perito Contador con Orientación en Computación<br>" +
+
+        "• Perito en Administración<br>" +
+
+        "• Secretariado y Oficinista Jurídico<br>" +
+
+        "• Bachillerato en Electricidad<br>" +
+
+        "• Bachillerato en Mecánica Automotriz<br>" +
+
+        "• Bachillerato en Ciencias y Letras con Orientación en Computación<br>" +
+
+        "• Y carreras de fin de semana.";
+
+    }
+
+
+    else if(tipo === "horarios"){
+
+        respuesta =
+
+        "🕐 Contamos con modalidad de " +
+
+        "<strong>Plan Diario</strong> y " +
+
+        "<strong>Plan Fin de Semana</strong>.<br><br>" +
+
+        "Puedes consultar la sección de Carreras " +
+
+        "para conocer nuestra oferta académica.";
+
+    }
+
+
+    else if(tipo === "contacto"){
+
+        respuesta =
+
+        "📞 Puedes comunicarte con nosotros:<br><br>" +
+
+        "+502 7884-6329<br>" +
+
+       
+
+        "Tecnologico2001@Hotmail.com" 
+
+    }
+
+
+    else if(tipo === "ubicacion"){
+
+        respuesta =
+
+        "📍 Estamos ubicados en:<br><br>" +
+
+        "Guazacapan Santa Rosa, Barrio San Sebastian.";
+
+    }
+
+
+    agregarMensaje(
+        respuesta,
+        "bot"
+    );
+
+}
+
+
+
+/* =====================================================
+   ENVIAR MENSAJE
+===================================================== */
+
+function enviarMensaje(){
+
+    const input =
+        document.getElementById("chatbotInput");
+
+
+    const texto =
+        input.value.trim();
+
+
+    if(texto === ""){
+
+        return;
+
+    }
+
+
+    agregarMensaje(
+        texto,
+        "usuario"
+    );
+
+
+    input.value = "";
+
+
+    setTimeout(function(){
+
+        const pregunta =
+            texto.toLowerCase();
+
+
+        let respuesta = "";
+
+
+
+        /* CARRERAS */
+
+        if(
+
+            pregunta.includes("carrera") ||
+
+            pregunta.includes("estudiar") ||
+
+            pregunta.includes("oferta") ||
+
+            pregunta.includes("bachillerato") ||
+
+            pregunta.includes("perito") ||
+
+            pregunta.includes("básicos") ||
+
+            pregunta.includes("basicos")
+
+        ){
+
+            respuesta =
+
+            "🎓 Puedes consultar todas nuestras " +
+
+            "carreras en la sección " +
+
+            "<strong>Carreras</strong> de la página.<br><br>" +
+
+            "Tenemos opciones de Plan Diario " +
+
+            "y Plan Fin de Semana.";
+
+        }
+
+
+
+        /* CONTACTO */
+
+        else if(
+
+            pregunta.includes("contacto") ||
+
+            pregunta.includes("telefono") ||
+
+            pregunta.includes("teléfono") ||
+
+            pregunta.includes("whatsapp") ||
+
+            pregunta.includes("número") ||
+
+            pregunta.includes("numero")
+
+        ){
+
+            respuesta =
+
+            "📞 Puedes contactarnos al:<br><br>" +
+
+            "+502 2450-1234<br>" +
+
+            "+502 5588-7788<br><br>" +
+
+            "📱 También tenemos WhatsApp.";
+
+        }
+
+
+
+        /* UBICACIÓN */
+
+        else if(
+
+            pregunta.includes("ubicacion") ||
+
+            pregunta.includes("ubicación") ||
+
+            pregunta.includes("donde") ||
+
+            pregunta.includes("dónde") ||
+
+            pregunta.includes("dirección") ||
+
+            pregunta.includes("direccion")
+
+        ){
+
+            respuesta =
+
+            "📍 Nuestra ubicación es:<br><br>" +
+
+            "Zona 1, Ciudad Tecnológica, Guatemala.";
+
+        }
+
+
+
+        /* HORARIOS */
+
+        else if(
+
+            pregunta.includes("horario") ||
+
+            pregunta.includes("horarios") ||
+
+            pregunta.includes("hora")
+
+        ){
+
+            respuesta =
+
+            "🕐 Contamos con Plan Diario " +
+
+            "y Plan Fin de Semana.<br><br>" +
+
+            "Puedes consultar nuestra oferta " +
+
+            "académica en la sección Carreras.";
+
+        }
+
+
+
+        /* SALUDOS */
+
+        else if(
+
+            pregunta.includes("hola") ||
+
+            pregunta.includes("buenas") ||
+
+            pregunta.includes("hey") ||
+
+            pregunta.includes("buenos días") ||
+
+            pregunta.includes("buenas tardes") ||
+
+            pregunta.includes("buenas noches")
+
+        ){
+
+            respuesta =
+
+            "👋 ¡Hola! Bienvenido al Tecnológico.<br><br>" +
+
+            "¿En qué puedo ayudarte?";
+
+        }
+
+
+
+        /* GRACIAS */
+
+        else if(
+
+            pregunta.includes("gracias") ||
+
+            pregunta.includes("muchas gracias")
+
+        ){
+
+            respuesta =
+
+            "😊 ¡Con mucho gusto! " +
+
+            "Estoy aquí para ayudarte.";
+
+        }
+
+
+
+        /* RESPUESTA GENERAL */
+
+        else{
+
+            respuesta =
+
+            "🤖 Gracias por tu pregunta.<br><br>" +
+
+            "Puedo ayudarte con información sobre:<br><br>" +
+
+            "🎓 Carreras<br>" +
+
+            "🕐 Horarios<br>" +
+
+            "📞 Contacto<br>" +
+
+            "📍 Ubicación<br><br>" +
+
+            "También puedes utilizar los botones " +
+
+            "que aparecen arriba.";
+
+        }
+
+
+        agregarMensaje(
+
+            respuesta,
+
+            "bot"
+
+        );
+
+
+    },500);
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
